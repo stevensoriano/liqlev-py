@@ -1,0 +1,16 @@
+{
+  "base": {
+    "tank_height_ft": 20.0,
+    "liquid_height_ft": 10.0,
+    "fluid": "Hydrogen",
+    "p_initial_psia": 20.0,
+    "p_final_psia": 15.0,
+    "gravity_g": 1.0e-3,
+    "time_step_s": 2.0,
+    "end_time_s": 600.0
+  },
+  "grid": {
+    "diameter_ft": [8.0, 12.0, 16.0, 20.0],
+    "vent_rate_lbm_s": [0.25, 0.5, 0.75, 1.0]
+  }
+}

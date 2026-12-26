@@ -1,0 +1,20 @@
+# Dimensionless liquid level rise against gravity level, digitized from a figure.
+# Source: NASA CR-109847 (GDC-DDB-70-003, 1970), Fig. 4-18, p. 4-30 (PDF page 80).
+# The figure is for a pressure decay of 0.02 psi/s from 19.5 to 13.8 psia. See data/README.md.
+gravity_g,level_rise
+0.0001,0.1409
+0.00015,0.1298
+0.0002,0.1220
+0.0003,0.1121
+0.0004,0.1053
+0.0005,0.1003
+0.0006,0.0965
+0.0008,0.0903
+0.001,0.0857
+0.0015,0.0773
+0.002,0.0711
+0.003,0.0629
+0.004,0.0574
+0.006,0.0500
+0.008,0.0446
+0.01,0.0411

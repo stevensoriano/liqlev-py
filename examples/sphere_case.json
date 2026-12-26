@@ -1,0 +1,13 @@
+{
+  "title": "Half-full hydrogen sphere",
+  "shape": "sphere",
+  "diameter_ft": 10.0,
+  "fill_fraction": 0.5,
+  "fluid": "Hydrogen",
+  "p_initial_psia": 20.0,
+  "p_final_psia": 15.0,
+  "vent_rate_lbm_s": 0.2,
+  "gravity_g": 1.0e-3,
+  "time_step_s": 1.0,
+  "end_time_s": 600.0
+}

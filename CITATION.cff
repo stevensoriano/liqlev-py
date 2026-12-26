@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: Please cite this software and the report that describes the model.
+title: "liqlev: liquid level rise in a cryogenic tank that vents in low gravity"
+type: software
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/stevensoriano/liqlev-python"
+authors:
+  - family-names: Soriano
+    given-names: Steven
+references:
+  - type: report
+    title: "Evaluation and Application of Data From Low-Gravity Orbital Experiment, Phase I - Final Report"
+    authors:
+      - family-names: Bradshaw
+        given-names: R. D.
+    institution:
+      name: "General Dynamics, Convair Division"
+    number: "NASA CR-109847, GDC-DDB-70-003"
+    year: 1970
+    month: 4
+    url: "https://ntrs.nasa.gov/citations/19700017832"
