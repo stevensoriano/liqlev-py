@@ -20,8 +20,8 @@ Saturn AS-203 hydrogen tank at 3e-4 g.
 Python 3.10 to 3.13:
 
 ```
-git clone https://github.com/stevensoriano/liqlev-python
-cd liqlev-python
+git clone https://github.com/stevensoriano/liqlev-py
+cd liqlev-py
 python -m pip install .
 ```
 
