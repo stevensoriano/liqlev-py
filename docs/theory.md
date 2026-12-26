@@ -142,7 +142,7 @@ Between 34 and 42 R they differ from CoolProp by these amounts:
 | Liquid density | -0.2 to -0.1 percent |
 | Vapor density | +3.6 to +4.2 percent |
 | Liquid heat capacity | -2.2 to -0.2 percent |
-| Heat of vaporization | -3.0 to -0.4 percent |
+| Heat of vaporization | -3.1 to -0.4 percent |
 | dP/dT | +2.2 to +2.7 percent |
 
 Other fluids use CoolProp saturation tables. `property_model="coolprop"` selects

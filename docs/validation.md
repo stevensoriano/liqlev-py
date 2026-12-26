@@ -55,7 +55,7 @@ uncertainty of 0.001.
 | 3.3 | 0.1355 | 0.1336 | 0.0007 | 0.0019 |
 
 At 3.1e-4 g, the value of the sample case, the RMS differences drop to 0.0003,
-0.0005 and 0.0006. The figure may have been drawn at that value.
+0.0004 and 0.0006. The figure may have been drawn at that value.
 
 Final pressures agree with the table inside Fig. 4-15: 15.34, 13.74 and 13.64
 psia at 400, 280 and 190 s.
